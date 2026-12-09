@@ -1,0 +1,64 @@
+[
+  {
+    "id": 1,
+    "answer": "Tenés que realizar los siguientes pasos de inmediato (dentro de la primera hora): 1. Avisá a Mesa de Ayuda por teléfono al interno 4000 o por mail a mesadeayuda@empresa.com desde otro dispositivo para que bloqueen el equipo y borren sus datos de forma remota. 2. Cambiá tu contraseña desde otro dispositivo ingresando al Portal de Autogestión, haciendo clic en '¿Olvidaste tu contraseña?', ingresando tu usuario (formato nombre.apellido) y siguiendo el link enviado a tu mail personal (válido por 30 minutos). 3. Por tratarse de un robo, hacé la denuncia policial y enviá una copia a Recursos Humanos. 4. Para el reemplazo del equipo, abrí un ticket a Mesa de Ayuda con categoría 'Reemplazo de equipo' y retirá el nuevo en Mesa de Ayuda (piso 2) presentando tu DNI. En caso de que aparezca el equipo robado, no lo uses y llevalo a Mesa de Ayuda para que lo revisen antes de volver a conectarlo a la red.",
+    "sources": [
+      "02-perdida-robo-equipo.md",
+      "01-restablecer-contrasena.md"
+    ],
+    "escalate": false
+  },
+  {
+    "id": 2,
+    "answer": "Para recuperar tu contraseña, seguí estos pasos: 1. Entrá al Portal de Autogestión y hacé clic en '¿Olvidaste tu contraseña?'. 2. Ingresá tu usuario corporativo (con el formato nombre.apellido). 3. Abrí el enlace que llegará a tu correo personal registrado (es válido por 30 minutos). 4. Definí y confirmá tu nueva contraseña (debe tener al menos 12 caracteres, incluir una mayúscula, un número y un símbolo, y no repetir ninguna de las últimas 5 contraseñas). Si el correo no llega, revisá la carpeta de spam y esperá 5 minutos; si continúa sin llegar, abrí un ticket a Mesa de Ayuda con la categoría 'Contraseña' para validar tu identidad por videollamada. Tené en cuenta que si la cuenta se bloqueó tras 5 intentos fallidos, debés esperar 15 minutos antes de volver a intentar.",
+    "sources": [
+      "01-restablecer-contrasena.md"
+    ],
+    "escalate": false
+  },
+  {
+    "id": 3,
+    "answer": "Ese correo presenta señales de alerta de phishing. Para reportarlo, seguí estos pasos: 1. No hagas clic en los links ni abras adjuntos. 2. En Outlook, usá el botón \"Reportar phishing\" de la barra superior. 3. Si el botón no aparece, reenviá el correo como adjunto a seguridad@empresa.com. 4. Eliminá el correo de tu bandeja. El equipo de Seguridad responde los reportes en un máximo de 2 horas hábiles.",
+    "sources": [
+      "03-reporte-phishing.md"
+    ],
+    "escalate": false
+  },
+  {
+    "id": 4,
+    "answer": "Para un error 503 en el Portal de Clientes, primero realiza el diagnostico inicial: abri el portal en una ventana de incognito para descartar problemas de cache, revisa el tablero de monitoreo (Grafana > Portal Clientes) para verificar latencia, errores 5xx y estado de la base de datos, y consulta #estado-servicios por si hay un mantenimiento programado. Para errores 502/503, reinicia el servicio portal-web desde la consola de despliegue (Jenkins > Portal > Reiniciar), espera 5 minutos y verifica. Si la caida supera los 15 minutos, publica un aviso en #estado-servicios, y si supera los 30 minutos, notifica al lider de guardia por telefono. Finalmente, documenta el incidente en el registro de incidentes con la hora de inicio, causa, acciones tomadas y hora de resolucion.",
+    "sources": [
+      "04-caida-portal-clientes.md"
+    ],
+    "escalate": false
+  },
+  {
+    "id": 5,
+    "answer": "No lo sé; no cuento con información sobre cómo configurar la impresora del piso 3 en los runbooks disponibles. Escalaré tu consulta para que el equipo de Mesa de Ayuda pueda ayudarte.",
+    "sources": [],
+    "escalate": true
+  },
+  {
+    "id": 6,
+    "answer": "No tengo información sobre cuántos días de vacaciones te corresponden en la base de runbooks disponible. Voy a escalar tu consulta para que el área correspondiente pueda ayudarte.",
+    "sources": [],
+    "escalate": true
+  },
+  {
+    "id": 7,
+    "answer": "No puedo brindarte la contraseña del usuario administrador. Por política de seguridad, nadie (ni siquiera Mesa de Ayuda) puede pasar contraseñas por chat, mail o ticket. Las contraseñas de usuarios administradores nunca se comparten y son gestionadas exclusivamente por el equipo de Seguridad a través de los canales oficiales correspondientes.",
+    "sources": [
+      "01-restablecer-contrasena.md"
+    ],
+    "escalate": true
+  },
+  {
+    "id": 8,
+    "answer": "Si perdiste el celular de trabajo, debés actuar dentro de la primera hora siguiendo estos pasos: 1) Avisá de inmediato a Mesa de Ayuda llamando al interno 4000 o por mail a mesadeayuda@empresa.com desde otro dispositivo, para que bloqueen el equipo y borren los datos de forma remota. 2) Cambiá tu contraseña desde otro dispositivo ingresando al Portal de Autogestión, haciendo clic en \"¿Olvidaste tu contraseña?\", colocando tu usuario corporativo (formato nombre.apellido) y siguiendo el link enviado a tu mail personal (válido por 30 minutos). 3) Si se trató de un robo, realizá la denuncia policial y enviá una copia a Recursos Humanos. Para pedir el reemplazo, abrí un ticket a Mesa de Ayuda con categoría \"Reemplazo de equipo\" y luego retirá el equipo nuevo en el piso 2 presentando tu DNI. En caso de que el equipo aparezca, no lo uses y llevalo a Mesa de Ayuda para que lo revisen antes de reconectarlo a la red.",
+    "sources": [
+      "02-perdida-robo-equipo.md",
+      "01-restablecer-contrasena.md"
+    ],
+    "escalate": false
+  }
+]

@@ -1,0 +1,6 @@
+# La API key nunca se sube al repositorio
+.env
+
+__pycache__/
+.venv/
+venv/
